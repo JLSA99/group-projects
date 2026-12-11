@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# macOS folder settings
+.DS_Store
+
+# Created by the program and by the tests (personal data, not for GitHub)
+data/transactions.csv
+data/limits.csv
+tests/tmp_test_*
+*.rejected.csv
+*.tmp
+
+# Reports written by the program (examples for the reviewer go in examples/exports/)
+/exports/

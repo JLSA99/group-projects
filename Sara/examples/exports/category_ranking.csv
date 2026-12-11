@@ -1,0 +1,8 @@
+currency,category,total_expenses,share_of_currency_expenses_pct
+EUR,home,1300.00,68.63
+EUR,food,327.50,17.29
+EUR,shopping,89.99,4.75
+EUR,leisure,77.00,4.06
+EUR,transport,55.50,2.93
+EUR,health,44.30,2.34
+USD,(no expenses),0.00,N/A

@@ -1,0 +1,26 @@
+[project]
+name = "budget-manager"
+version = "1.0.0"
+description = "Interactive personal budget manager (command line)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=3.1.2",
+]
+
+# Creates the command "budget", so the program can be started with:
+#   uv run budget
+# "budget_manager.cli:main" means: in the file budget_manager/cli.py, run main().
+[project.scripts]
+budget = "budget_manager.cli:main"
+
+# Makes the src/ layout importable (manual 9.1). Without it,
+# "import budget_manager" fails.
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

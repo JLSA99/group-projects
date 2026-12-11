@@ -5,7 +5,7 @@ Each member of the group has their own folder for their project.
 | Member | Folder | Project |
 |---|---|---|
 | Jota | [Jota/](Jota/) | Budget Manager ([original repo](https://github.com/JLSA99/budget-manager)) |
-| Sara | [Sara/](Sara/) | Coming soon |
+| Sara | [Sara/](Sara/) | Personal Budget Manager with pandas ([original repo](https://github.com/ferreirasara-cpu/Practice-2-Personal-Budget-Manager-pandas)) |
 | Emile | [Emile/](Emile/) | Coming soon |
 | Tomas | [Tomas/](Tomas/) | Coming soon |
 | Blas | [Blas/](Blas/) | Coming soon |

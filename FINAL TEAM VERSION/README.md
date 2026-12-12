@@ -1,6 +1,6 @@
 # Personal Budget Manager: final team version (Practice 2)
 
-This is the version our group (Jota, Sara, Susana, Tomas, Emile) chose as the
+This is the version our group (Jota, Sara, Susana, Tomas, Blas, Emile) chose as the
 final version of Practice 2, after reviewing every member's submission in this
 repository. It is Emile's submitted Practice 2 code, unchanged. The design
 choices behind it are in DESIGN.md and are explained in our presentation (slides and speaker script in `presentation/`).

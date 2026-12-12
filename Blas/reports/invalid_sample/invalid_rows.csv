@@ -1,0 +1,16 @@
+row,id,date,kind,category,amount,currency,reason
+4,T003,2026-10-04,expense,food,65.40,EUR,"duplicate id T003 (rows 4, 5); all copies excluded"
+5,T003,2026-10-06,expense,transport,20.00,EUR,"duplicate id T003 (rows 4, 5); all copies excluded"
+6,T005,2026-02-30,expense,food,12.00,EUR,date '2026-02-30' is not a real calendar day
+7,T006,10/16/2026,expense,food,9.99,EUR,date must be YYYY-MM-DD (got '10/16/2026')
+8,T007,2026-10-08,expense,food,abc,EUR,amount must be a number (got 'abc')
+9,T008,2026-10-09,expense,food,-15.00,EUR,amount must be > 0 (got '-15.00')
+10,T009,2026-10-10,expense,food,0,EUR,amount must be > 0 (got '0')
+11,T010,2026-10-11,expense,utilities,18.505,EUR,amount can have at most 2 decimals (got '18.505')
+12,T011,2026-10-12,expense,food,inf,EUR,amount must be a normal number (got 'inf')
+13,T012,2026-10-13,expense,food,,EUR,missing value for 'amount'
+14,T013,2026-10-14,expense,gambling,30.00,EUR,"unknown category 'gambling'; allowed: food, housing, transport, utilities, entertainment, health, salary, other"
+15,T014,2026-10-15,expense,Food,9.99,EUR,"unknown category 'Food'; allowed: food, housing, transport, utilities, entertainment, health, salary, other"
+16,T015,2026-10-16,refund,food,10.00,EUR,"kind must be one of expense, income (got 'refund')"
+17,T016,2026-10-17,expense,food,25.00,JPY,"currency must be one of EUR, USD, GBP (got 'JPY')"
+18,X17,2026-10-18,expense,food,5.00,EUR,id must look like T001 (got 'X17')

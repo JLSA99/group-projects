@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+data/transactions.csv
+data/transactions.csv.lock
+data/transactions.csv.tmp
+data/backups/

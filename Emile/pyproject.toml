@@ -1,0 +1,24 @@
+[project]
+name = "budget-manager"
+version = "0.1.0"
+description = "A command-line personal budget manager that checks every transaction before saving it."
+readme = "README.md"
+authors = [
+    { name = "Emile Holemans", email = "148874544+emileholemans@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "pandas>=3.1.2",
+]
+
+[project.scripts]
+budget = "budget_manager.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.12.22,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
